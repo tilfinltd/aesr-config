@@ -23,12 +23,15 @@
     "prepare": "npm run build"
   },
   "devDependencies": {
-    "@types/node": "^25.6.0",
-    "prettier": "3.4.2",
-    "tsx": "^4.21.0",
+    "@types/node": "^24",
+    "prettier": "^3.10.1",
+    "tsx": "^4.23.15",
     "typescript": "^6.0.3"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=24"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
   }
 }
