@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@types/node": "^24",
-    "prettier": "3.4.2",
+    "prettier": "^3.10.1",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3"
   },
